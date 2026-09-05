@@ -4,10 +4,10 @@
   "description": "NestJS WebSocket WebRTC Signaling Server for PhoneCam",
   "main": "dist/main.js",
   "scripts": {
-    "build": "nest build || tsc",
-    "start": "ts-node src/main.ts",
-    "start:dev": "ts-node-dev --respawn --transpile-only src/main.ts",
-    "start:prod": "node dist/main"
+    "build": "node init && nest build || tsc",
+    "start": "node init && ts-node src/main.ts",
+    "start:dev": "node init && ts-node-dev --respawn --transpile-only src/main.ts",
+    "start:prod": "node init && node dist/main"
   },
   "dependencies": {
     "@nestjs/common": "^10.4.15",

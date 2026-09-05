@@ -1,21 +1,21 @@
 {
   "name": "phonecam-desktop",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "PhoneCam Desktop Receiver Software",
   "homepage": "https://cam-backend-4bdx.onrender.com",
   "main": "main.js",
   "author": "PhoneCam",
   "scripts": {
-    "start": "electron .",
-    "dev": "electron .",
-    "build": "electron-builder --win",
-    "build:dir": "electron-builder --win --dir",
-    "build:portable": "electron-builder --win portable"
+    "start": "node init && electron .",
+    "dev": "node init && electron .",
+    "build": "node init && electron-builder --win",
+    "build:dir": "node init && electron-builder --win --dir",
+    "build:portable": "node init && electron-builder --win portable"
   },
   "build": {
     "appId": "com.phonecam.studio",
     "productName": "PhoneCam Studio",
-    "copyright": "Copyright © 2026 PhoneCam",
+    "copyright": "Copyright \u00a9 2026 PhoneCam",
     "directories": {
       "output": "dist"
     },

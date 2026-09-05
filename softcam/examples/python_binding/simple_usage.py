@@ -4,6 +4,8 @@ import numpy as np
 from x64.Release import softcam
 
 
+import utils.transport
+import utils.session
 class DrawSomething:
     def __init__(self):
         self.t = 0
